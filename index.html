@@ -1,0 +1,1239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Detailed interactive Class 12 CBSE Mathematics syllabus completion checklist for session 2026-27 — 13 chapters, topic by topic.">
+<link rel="icon" href="data:,">
+<title>Class 12 CBSE Mathematics Syllabus Checklist 2026-27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080a; --bg2:#081014; --card:rgba(13,22,26,.78); --card2:rgba(17,29,34,.9);
+  --line:rgba(148,210,199,.16); --line2:rgba(148,210,199,.32);
+  --ink:#eef7f3; --muted:#a7bcb4; --faint:#7d938a;
+  --teal:#2ee6b8; --teal2:#19b8d6; --violet:#9b7bff; --gold:#ffc94d; --rose:#ff7a9c;
+  --radius:20px; --dock-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.5; overflow-x:hidden;
+  padding-bottom:calc(var(--dock-h) + 34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+::selection{background:rgba(46,230,184,.35)}
+a{color:var(--teal)}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:8px}
+
+/* ---------- vgpu / motion-bits backdrop ---------- */
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora::before,.aurora::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{width:62vw;height:62vw;min-width:420px;min-height:420px;left:-18vw;top:-26vw;
+  background:radial-gradient(circle at 35% 35%,rgba(46,230,184,.55),rgba(25,184,214,.18) 55%,transparent 72%);
+  animation:drift1 22s ease-in-out infinite alternate}
+.aurora::after{width:56vw;height:56vw;min-width:380px;min-height:380px;right:-16vw;top:8vh;
+  background:radial-gradient(circle at 60% 40%,rgba(155,123,255,.5),rgba(255,201,77,.14) 58%,transparent 74%);
+  animation:drift2 26s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(9vw,7vh) scale(1.12)}}
+@keyframes drift2{to{transform:translate(-8vw,10vh) scale(1.08)}}
+.grid-overlay{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(148,210,199,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,210,199,.045) 1px,transparent 1px);
+  background-size:54px 54px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:26px 18px 10px}
+
+/* ---------- hero ---------- */
+.hero{padding:22px 4px 8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+h1{font-family:"Sora",sans-serif;font-size:clamp(2rem,5.6vw,3.55rem);line-height:1.06;font-weight:800;margin:0 0 14px;letter-spacing:-.02em;max-width:16ch}
+h1 .grad{background:linear-gradient(92deg,var(--teal),var(--teal2) 45%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--muted);font-size:1.02rem;max-width:68ch;margin:0 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;color:var(--muted);font-size:.9rem}
+.legend b{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;
+  padding:2px 8px;border-radius:999px;vertical-align:2px;white-space:nowrap}
+.tag.e{color:#06251c;background:var(--teal)}
+.tag.s{color:var(--gold);border:1px solid rgba(255,201,77,.55);background:rgba(255,201,77,.08)}
+
+/* ---------- 2026-27 update note ---------- */
+.update-note{margin-top:22px;background:rgba(255,201,77,.07);border:1px solid rgba(255,201,77,.38);
+  border-radius:var(--radius);padding:18px 20px;backdrop-filter:blur(12px)}
+.update-note h2{font-family:"Sora",sans-serif;font-size:1.08rem;margin:0 0 8px}
+.update-note h2 .tag{margin-left:6px}
+.update-note p{color:var(--muted);margin:0 0 8px;font-size:.94rem}
+.update-note ul{margin:6px 0 0;padding-left:20px;color:var(--muted);font-size:.94rem}
+.update-note li{margin:4px 0}
+.update-note b,.update-note strong{color:var(--ink)}
+.update-note a{font-weight:700}
+
+/* ---------- dashboard ---------- */
+.dash{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.dash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(520px circle at var(--mx,18%) var(--my,0%),rgba(46,230,184,.13),transparent 62%)}
+.dash-top{display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative}
+.ringbox{position:relative;width:148px;height:148px;flex:0 0 auto}
+.ringbox svg{transform:rotate(-90deg);width:100%;height:100%;display:block}
+.ring-bg{fill:none;stroke:rgba(148,210,199,.16);stroke-width:11}
+.ring-fg{fill:none;stroke:url(#ringGrad);stroke-width:11;stroke-linecap:round;transition:stroke-dashoffset .7s cubic-bezier(.22,1,.36,1)}
+.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-label .pct{font-family:"Sora",sans-serif;font-size:2.15rem;font-weight:800;line-height:1}
+.ring-label .cap{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.stats{flex:1 1 420px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:rgba(5,10,12,.5);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+.stat .num{font-family:"JetBrains Mono",monospace;font-size:1.28rem;font-weight:700;line-height:1.15}
+.stat .lbl{color:var(--muted);font-size:.8rem;margin-top:4px}
+.bar-track{margin-top:20px;height:14px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;position:relative}
+.bar-fill{height:100%;width:0%;border-radius:999px;
+  background:linear-gradient(90deg,var(--teal),var(--teal2),var(--violet));
+  box-shadow:0 0 18px rgba(46,230,184,.55);transition:width .7s cubic-bezier(.22,1,.36,1)}
+.bar-note{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.87rem;margin-top:9px}
+.bar-note strong{color:var(--ink)}
+
+/* ---------- toolbar ---------- */
+.toolbar{position:sticky;top:10px;z-index:20;margin-top:18px;background:rgba(7,14,17,.88);
+  border:1px solid var(--line);border-radius:16px;padding:12px;backdrop-filter:blur(16px)}
+.toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 220px;display:flex;align-items:center;gap:9px;background:rgba(5,10,12,.65);
+  border:1px solid var(--line);border-radius:12px;padding:0 13px;min-height:44px}
+.search svg{flex:0 0 auto;opacity:.7}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--ink);min-height:42px;outline:none}
+.search input::placeholder{color:var(--faint)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem;transition:all .2s}
+.seg button:hover,.btn:hover{color:var(--ink);border-color:var(--line2)}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.danger{color:var(--rose);border-color:rgba(255,122,156,.4)}
+.btn.danger:hover{background:rgba(255,122,156,.12);color:#ffb3c6}
+.toolbar-row + .toolbar-row{margin-top:10px}
+.save-note{color:var(--faint);font-size:.83rem;margin:10px 2px 0}
+.save-note strong{color:var(--muted)}
+
+/* ---------- chapters ---------- */
+.chapter{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(12px);overflow:hidden;position:relative;scroll-margin-top:128px}
+.chapter::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(560px circle at var(--mx,50%) var(--my,0%),hsla(var(--hue,165),90%,62%,.12),transparent 62%)}
+.chapter:hover::before{opacity:1}
+.chapter.done{border-color:rgba(46,230,184,.55)}
+.ch-head{position:relative;padding:20px 22px 16px}
+.ch-head-main{display:flex;gap:16px;align-items:flex-start}
+.ch-num{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;color:#06251c;
+  background:linear-gradient(140deg,hsl(var(--hue,165),88%,62%),hsl(calc(var(--hue,165) + 42),85%,58%));
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  box-shadow:0 6px 22px hsla(var(--hue,165),90%,55%,.35)}
+.ch-titlebox{flex:1;min-width:0}
+.ch-titlebox h2{font-family:"Sora",sans-serif;font-size:clamp(1.25rem,3vw,1.6rem);margin:2px 0 5px;line-height:1.2;letter-spacing:-.01em}
+.ch-focus{color:var(--muted);font-size:.93rem;margin:0;max-width:72ch}
+.ch-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.pill{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:rgba(5,10,12,.45)}
+.pill b{color:var(--ink)}
+.pill.count{color:var(--teal);border-color:rgba(46,230,184,.45)}
+.ch-actions{display:flex;gap:7px;flex-wrap:wrap;flex:0 0 auto}
+.mini-btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:7px 13px;font-size:.82rem;font-weight:700;min-height:38px;transition:all .2s}
+.mini-btn:hover{color:var(--ink);border-color:var(--line2)}
+.ch-bar{height:8px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;margin-top:16px}
+.ch-bar-fill{height:100%;width:0%;border-radius:999px;transition:width .6s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(90deg,hsl(var(--hue,165),88%,58%),hsl(calc(var(--hue,165) + 42),85%,60%))}
+.ch-body{position:relative;padding:4px 22px 20px}
+.chapter.collapsed .ch-body{display:none}
+.group{margin-top:18px}
+.group h3{font-family:"Sora",sans-serif;font-size:.98rem;margin:0 0 4px;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.group h3 .g-count{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);font-weight:700}
+.items{list-style:none;margin:6px 0 0;padding:0}
+.item label{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:11px;cursor:pointer;min-height:44px;transition:background .18s}
+.item label:hover{background:rgba(148,210,199,.06)}
+.item input[type="checkbox"]{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:23px;height:23px;margin-top:1px;
+  border:2px solid rgba(148,210,199,.5);border-radius:7px;background:rgba(5,10,12,.55);cursor:pointer;position:relative;transition:all .18s}
+.item input[type="checkbox"]:hover{border-color:var(--teal)}
+.item input[type="checkbox"]:checked{background:var(--teal);border-color:var(--teal);box-shadow:0 0 12px rgba(46,230,184,.5)}
+.item input[type="checkbox"]:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:12px;
+  border:solid #06251c;border-width:0 3px 3px 0;transform:rotate(43deg)}
+.item .txt{flex:1;color:#d9e8e1;font-size:.96rem}
+.item.done .txt{color:var(--faint);text-decoration:line-through;text-decoration-color:rgba(46,230,184,.65);text-decoration-thickness:1.5px}
+.item .tag{margin-top:3px}
+.empty{display:none;margin-top:22px;text-align:center;color:var(--muted);border:1px dashed var(--line2);
+  border-radius:var(--radius);padding:38px 20px;background:rgba(8,16,20,.6)}
+.empty.show{display:block}
+footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6px;max-width:72ch;margin:0 auto}
+
+/* ---------- dock ---------- */
+.dock{position:fixed;left:50%;transform:translateX(-50%);z-index:30;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  width:min(640px,calc(100vw - 16px));display:flex;gap:2px;padding:7px;
+  background:rgba(7,14,17,.9);border:1px solid var(--line2);border-radius:18px;backdrop-filter:blur(18px);
+  box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.dock button{flex:1;min-width:0;min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);
+  font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.86rem;position:relative;transition:all .2s;padding:4px 0}
+.dock button:hover{color:var(--ink);background:rgba(148,210,199,.1)}
+.dock button.active{color:#06251c;background:var(--teal)}
+.dock button .dot{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold);display:none}
+.dock button.partial .dot{display:block}
+.dock button.complete{color:var(--teal)}
+.dock button.complete.active{color:#06251c}
+
+/* ---------- modal + toast ---------- */
+.modal-back{position:fixed;inset:0;z-index:50;background:rgba(2,5,6,.72);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:18px}
+.modal-back.show{display:flex}
+.modal{background:var(--card2);border:1px solid var(--line2);border-radius:18px;padding:24px;max-width:430px;width:100%}
+.modal h2{font-family:"Sora",sans-serif;margin:0 0 10px;font-size:1.25rem}
+.modal p{color:var(--muted);margin:0 0 20px}
+.modal-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.btn.solid{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.solid-red{background:var(--rose);color:#2b0712;border-color:var(--rose)}
+.toast{position:fixed;left:50%;transform:translate(-50%,16px);z-index:60;opacity:0;pointer-events:none;
+  bottom:calc(var(--dock-h) + 26px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  background:rgba(9,20,23,.95);border:1px solid rgba(46,230,184,.5);color:var(--ink);
+  padding:11px 18px;border-radius:999px;font-weight:700;font-size:.9rem;transition:all .3s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .wrap{padding:18px 12px 6px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dash{padding:18px 15px}
+  .dash-top{justify-content:center}
+  .ringbox{width:128px;height:128px}
+  .ch-head{padding:17px 15px 13px}
+  .ch-body{padding:2px 12px 16px}
+  .ch-head-main{flex-wrap:wrap}
+  .ch-actions{width:100%}
+  .ch-actions .mini-btn{flex:1}
+  .item .txt{font-size:.93rem}
+  .toolbar{top:6px}
+  .chapter{scroll-margin-top:196px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  #particles,.aurora,.grid-overlay,.dock,.toolbar,.toast,.modal-back,.ch-actions{display:none !important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .chapter,.dash{background:#fff;border-color:#ccc;break-inside:avoid}
+  .chapter.collapsed .ch-body{display:block}
+  .item .txt,.ch-focus,.lede,.legend{color:#222}
+  h1 .grad{color:#111;-webkit-text-fill-color:#111}
+}
+</style>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">CBSE Class 12 · Mathematics (041) · Session 2026-27 · Board Revision Tracker</p>
+    <h1>Tick the syllabus. <span class="grad">Own the paper.</span></h1>
+    <p class="lede">Every chapter of the CBSE Class 12 Mathematics syllabus for session 2026-27 (rationalised NCERT), broken into broad topics and detailed subtopics — definitions, theorems, formulas, standard derivations, graphs and the problem types examiners repeat. Tick each subtopic only when you can recall and apply it without looking.</p>
+    <div class="legend">
+      <span><span class="tag e">ESSENTIAL</span> <b>Board core</b> — finish these first, in every chapter.</span>
+      <span><span class="tag s">SUPPLEMENTARY</span> <b>Revision stretch</b> — exceptions, extra conversions and drill work for full marks.</span>
+    </div>
+  </header>
+
+  <section class="update-note reveal" aria-label="Syllabus basis for 2026-27">
+    <h2>Checked for 2026-27 <span class="tag s">CBSE CURRICULUM 041</span></h2>
+    <p>Checked against the official <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf" target="_blank" rel="noopener">CBSE Mathematics (041) curriculum for 2026-27</a>: <strong>13 chapters in 6 units, 80 theory marks</strong> — Relations &amp; Functions 8, Algebra 10, Calculus 35, Vectors &amp; 3D Geometry 14, Linear Programming 5, Probability 8 (plus 20 internal assessment). CBSE fixes marks unit-wise, so chapter marks here are approximate splits of those unit totals.</p>
+    <ul>
+      <li><b>Excluded as deleted / out of syllabus:</b> binary operations, Rolle's &amp; Lagrange's mean value theorems, tangents &amp; normals, equation of a plane, scalar triple product, random variables &amp; binomial distribution.</li>
+    </ul>
+  </section>
+
+  <section class="dash reveal" id="dash" aria-label="Overall progress">
+    <div class="dash-top">
+      <div class="ringbox">
+        <svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2ee6b8"/><stop offset="55%" stop-color="#19b8d6"/><stop offset="100%" stop-color="#9b7bff"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="74" cy="74" r="62"></circle>
+          <circle class="ring-fg" id="ringFg" cx="74" cy="74" r="62"></circle>
+        </svg>
+        <div class="ring-label"><span class="pct" id="overallPct">0%</span><span class="cap">Complete</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" id="statDone">0 / 0</div><div class="lbl">Subtopics completed</div></div>
+        <div class="stat"><div class="num" id="statEssential">0 / 0</div><div class="lbl">Essential subtopics done</div></div>
+        <div class="stat"><div class="num" id="statChapters">0 / 13</div><div class="lbl">Chapters fully finished</div></div>
+        <div class="stat"><div class="num" id="statTime">—</div><div class="lbl">Suggested study time left*</div></div>
+      </div>
+    </div>
+    <div class="bar-track" role="progressbar" aria-label="Overall syllabus completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barTrack">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+    <div class="bar-note">
+      <span id="barMsg"><strong>Start with Chapter 1.</strong> One honest tick at a time.</span>
+      <span>*First-pass estimate: NCERT + examples + PYQs. Revision rounds run far faster.</span>
+    </div>
+  </section>
+
+  <div class="toolbar" role="region" aria-label="Checklist controls">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a7bcb4" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input type="search" id="searchInput" placeholder="Search a topic — e.g. Bayes, adjoint, chain rule…" aria-label="Search subtopics">
+      </label>
+      <div class="seg" id="filterSeg" role="group" aria-label="Filter subtopics">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="E" aria-pressed="false">Essential</button>
+        <button type="button" data-filter="S" aria-pressed="false">Supplementary</button>
+        <button type="button" data-filter="remaining" aria-pressed="false">Remaining</button>
+        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <button type="button" class="btn" id="expandBtn">Expand all</button>
+      <button type="button" class="btn" id="collapseBtn">Collapse all</button>
+      <button type="button" class="btn" id="exportBtn">Export progress</button>
+      <button type="button" class="btn" id="importBtn">Import progress</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button type="button" class="btn" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn danger" id="resetBtn">Reset progress</button>
+    </div>
+    <p class="save-note"><strong>Your ticks auto-save</strong> in this browser and come back when you reload. Use <strong>Export progress</strong> to back them up or move them to another device, and <strong>Import progress</strong> to restore that file anywhere.</p>
+  </div>
+
+  <main id="chapters"></main>
+  <div class="empty" id="emptyState">
+    <p style="margin:0 0 6px;font-weight:800;color:var(--ink)">Nothing matches that filter.</p>
+    <p style="margin:0">Try a different search word, or switch the filter back to “All”.</p>
+  </div>
+
+  <footer>
+    Built on the CBSE Class 12 Mathematics (041) syllabus for session 2026-27 and the rationalised NCERT textbook — deleted / out-of-syllabus topics are excluded.
+    CBSE fixes marks unit-wise, not chapter-wise; chapter marks shown are approximate splits of the official unit totals (80-mark theory paper) and can shift slightly year to year.
+    Suggested times assume a first proper pass with NCERT examples, in-text questions, exercises and previous-year questions.
+  </footer>
+</div>
+
+<nav class="dock" id="dock" aria-label="Jump to chapter"></nav>
+
+<div class="modal-back" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h2 id="resetTitle">Reset all progress?</h2>
+    <p id="resetText">Every tick in all 13 chapters will be cleared. Export your progress first if you want a backup.</p>
+    <div class="modal-btns">
+      <button type="button" class="btn" id="resetCancel">Keep my ticks</button>
+      <button type="button" class="btn solid-red" id="resetConfirm">Yes, reset everything</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* Each item: [text, "E"|"S", stableId] — E = Essential (board core), S = Supplementary (revision stretch).
+   stableId is the permanent key for saved ticks (localStorage + Export/Import): NEVER change or reuse one.
+   Inserting, deleting or reordering topics must keep every existing stableId as-is; a brand-new topic
+   gets a fresh, never-before-used ID (any unique string), so a saved tick can never move to another topic. */
+var CHAPTERS = [
+{title:"Relations and Functions", time:"6–8 hrs", hours:7, marks:4, hue:165,
+ focus:"Unit I opener: equivalence relations and one-one / onto functions. Short chapter, but the proof-writing format here is free marks.",
+ groups:[
+  {name:"Relations — types", items:[
+   ["Relation on a set — definition; domain, co-domain and range of a relation","E","m1-g1-i1"],
+   ["Reflexive relation: (a, a) ∈ R for every a — checking with examples and counterexamples","E","m1-g1-i2"],
+   ["Symmetric relation: (a, b) ∈ R ⇒ (b, a) ∈ R — checking and disproving","E","m1-g1-i3"],
+   ["Transitive relation: (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R — checking all pairs carefully","E","m1-g1-i4"],
+   ["Equivalence relation = reflexive + symmetric + transitive — full three-part proof format","E","m1-g1-i5"],
+   ["Equivalence classes: [a] = {x : x R a}; partition of the set into disjoint classes","E","m1-g1-i6"],
+   ["Standard examples: a R b iff a − b is divisible by n; a R b iff |a − b| is even; points at same distance from origin","E","m1-g1-i7"],
+   ["Relations on sets of lines / triangles: parallel to, perpendicular to, congruent to, similar to — which properties hold","E","m1-g1-i8"],
+   ["Empty relation and universal relation — why both are equivalence-type edge cases","S","m1-g1-i9"],
+   ["Counting relations: number of relations from A to B is 2^(mn); reflexive relations 2^(n²−n) idea","S","m1-g1-i10"]
+  ]},
+  {name:"Functions — one-one and onto", items:[
+   ["Function — definition; domain, co-domain, range; f: A → B notation","E","m1-g2-i1"],
+   ["One-one (injective) function: f(x₁) = f(x₂) ⇒ x₁ = x₂ — algebraic proof method","E","m1-g2-i2"],
+   ["Onto (surjective) function: range = co-domain; for every y there is an x with f(x) = y","E","m1-g2-i3"],
+   ["Bijective function = one-one and onto; checking both halves separately","E","m1-g2-i4"],
+   ["Checking one-one/onto for f(x) = x², x³, |x|, [x], eˣ, log x on R, R⁺, N, Z as given","E","m1-g2-i5"],
+   ["Graph test: horizontal line test for one-one; range read from the graph for onto","E","m1-g2-i6"],
+   ["Many-one and into functions — spotting them from arrow diagrams and graphs","S","m1-g2-i7"],
+   ["Domain/range restrictions that turn a function bijective (e.g. x² on R⁺ → R⁺)","S","m1-g2-i8"]
+  ]}
+ ]},
+{title:"Inverse Trigonometric Functions", time:"6–8 hrs", hours:7, marks:4, hue:195,
+ focus:"Principal values and graphs are the whole game. Learn the principal-value table cold and every question becomes substitution.",
+ groups:[
+  {name:"Definition, domain, range, principal value", items:[
+   ["Why inverse trig functions need restricted domains (trig functions are many-one on R)","E","m2-g1-i1"],
+   ["Principal value branch of sin⁻¹x: domain [−1, 1], range [−π/2, π/2]","E","m2-g1-i2"],
+   ["Principal value branch of cos⁻¹x: domain [−1, 1], range [0, π]","E","m2-g1-i3"],
+   ["Principal value branch of tan⁻¹x: domain R, range (−π/2, π/2)","E","m2-g1-i4"],
+   ["Principal value branches of cosec⁻¹x, sec⁻¹x, cot⁻¹x — domain and range of each","E","m2-g1-i5"],
+   ["Principal value table: sin⁻¹, cos⁻¹, tan⁻¹ of 0, ±1/2, ±1/√2, ±√3/2, ±1","E","m2-g1-i6"],
+   ["Finding principal values: sin⁻¹(−1/2), cos⁻¹(−1/√2), tan⁻¹(−√3), sec⁻¹(2), cot⁻¹(−1) type","E","m2-g1-i7"],
+   ["Domain check first: why sin⁻¹(2), cos⁻¹(3/2) are not defined","E","m2-g1-i8"]
+  ]},
+  {name:"Graphs", items:[
+   ["Graph of y = sin⁻¹x with domain/range marked; reflection of y = sin x in y = x","E","m2-g2-i1"],
+   ["Graph of y = cos⁻¹x and y = tan⁻¹x with asymptotes for tan⁻¹x at y = ±π/2","E","m2-g2-i2"],
+   ["Graphs of cosec⁻¹x, sec⁻¹x, cot⁻¹x — shape, breaks and end behaviour","S","m2-g2-i3"],
+   ["Reading values and sign of inverse trig functions from their graphs","S","m2-g2-i4"]
+  ]},
+  {name:"Identities & simplification", items:[
+   ["sin⁻¹x + cos⁻¹x = π/2 for x ∈ [−1, 1]; tan⁻¹x + cot⁻¹x = π/2 for all real x","E","m2-g3-i1"],
+   ["sec⁻¹x + cosec⁻¹x = π/2 for |x| ≥ 1","E","m2-g3-i2"],
+   ["sin⁻¹(−x) = −sin⁻¹x, tan⁻¹(−x) = −tan⁻¹x; cos⁻¹(−x) = π − cos⁻¹x, cot⁻¹(−x) = π − cot⁻¹x","E","m2-g3-i3"],
+   ["tan⁻¹x + tan⁻¹y formula with the xy < 1 / xy > 1 cases and sign correction","S","m2-g3-i4"],
+   ["Simplifying expressions like sin⁻¹(sin θ), tan⁻¹(tan θ) by bringing θ into principal range","S","m2-g3-i5"],
+   ["Mixed simplifications: cos(tan⁻¹x), sin(cos⁻¹x) using a right-triangle picture","S","m2-g3-i6"]
+  ]}
+ ]},
+{title:"Matrices", time:"10–12 hrs", hours:11, marks:5, hue:215,
+ focus:"Algebra unit, half the marks. Operations, transpose, symmetric/skew-symmetric and inverse — accuracy with entries is everything.",
+ groups:[
+  {name:"Basics & types", items:[
+   ["Matrix — definition, order m × n, entries aᵢⱼ, row/column matrices","E","m3-g1-i1"],
+   ["Types: square, diagonal, scalar, identity (unit), zero/null matrix — recognition","E","m3-g1-i2"],
+   ["Equality of matrices: same order and corresponding entries equal; finding unknowns x, y","E","m3-g1-i3"],
+   ["Constructing a matrix from a rule aᵢⱼ = f(i, j) (e.g. aᵢⱼ = i + j, |i − j|, 2i − j)","E","m3-g1-i4"]
+  ]},
+  {name:"Operations", items:[
+   ["Addition/subtraction of matrices — same order condition; entry-wise working","E","m3-g2-i1"],
+   ["Scalar multiplication kA and its properties (k(A+B), (k+l)A, k(lA))","E","m3-g2-i2"],
+   ["Matrix multiplication: conformability (columns of first = rows of second); order of product","E","m3-g2-i3"],
+   ["Computing AB entry by entry (row × column) for 2×2 and 3×3 matrices","E","m3-g2-i4"],
+   ["AB ≠ BA in general — non-commutativity, with a 2×2 counterexample","E","m3-g2-i5"],
+   ["Non-zero matrices whose product is the zero matrix (square matrices of order 2)","E","m3-g2-i6"],
+   ["Associativity (AB)C = A(BC) and distributivity A(B+C) = AB + AC — statement and use","E","m3-g2-i7"],
+   ["Identity matrix: AI = IA = A; powers A², A³ and polynomial-in-A questions (A² − 5A + 6I = O type)","E","m3-g2-i8"],
+   ["Word problems as matrices: cost/quantity tables, marks tables — set up, multiply, interpret","S","m3-g2-i9"]
+  ]},
+  {name:"Transpose, symmetric & skew-symmetric", items:[
+   ["Transpose Aᵀ — definition; (Aᵀ)ᵀ = A, (A+B)ᵀ = Aᵀ+Bᵀ, (kA)ᵀ = kAᵀ","E","m3-g3-i1"],
+   ["(AB)ᵀ = BᵀAᵀ — reversal law, statement and verification on examples","E","m3-g3-i2"],
+   ["Symmetric matrix: Aᵀ = A (aᵢⱼ = aⱼᵢ); skew-symmetric: Aᵀ = −A (diagonal entries zero)","E","m3-g3-i3"],
+   ["Every square matrix A = ½(A + Aᵀ) + ½(A − Aᵀ): symmetric + skew-symmetric split","E","m3-g3-i4"],
+   ["Finding unknowns so a matrix is symmetric / skew-symmetric","E","m3-g3-i5"],
+   ["A + Aᵀ is symmetric and A − Aᵀ is skew-symmetric — proof; AAᵀ / AᵀA symmetry","S","m3-g3-i6"]
+  ]},
+  {name:"Inverse of a matrix", items:[
+   ["Invertible matrix: AB = BA = I ⇒ B = A⁻¹; inverse exists only for square matrices","E","m3-g4-i1"],
+   ["Uniqueness of inverse — proof (if B and C are inverses, B = C)","E","m3-g4-i2"],
+   ["(AB)⁻¹ = B⁻¹A⁻¹ reversal law; (A⁻¹)⁻¹ = A; (Aᵀ)⁻¹ = (A⁻¹)ᵀ","E","m3-g4-i3"],
+   ["Checking invertibility / finding inverse by the definition AB = I for 2×2 matrices","E","m3-g4-i4"],
+   ["Solving matrix equations AX = B, XA = B using inverse (order matters)","S","m3-g4-i5"],
+   ["Inverse via adjoint method is in Determinants — link: A⁻¹ = adj A / |A|","S","m3-g4-i6"]
+  ]}
+ ]},
+{title:"Determinants", time:"8–10 hrs", hours:9, marks:5, hue:240,
+ focus:"Adjoint, inverse and solving linear equations — one long-answer question is almost guaranteed from this chapter.",
+ groups:[
+  {name:"Determinant value", items:[
+   ["Determinant of a 2×2 matrix: |a b; c d| = ad − bc","E","m4-g1-i1"],
+   ["Determinant of a 3×3 matrix by expansion along a row/column with cofactor signs (+ − + / − + − / + − +)","E","m4-g1-i2"],
+   ["Choosing the row/column with most zeros to expand; simplifying before expanding","E","m4-g1-i3"],
+   ["Singular matrix |A| = 0 vs non-singular |A| ≠ 0 — meaning for inverse and equations","E","m4-g1-i4"],
+   ["Determinant with unknowns: |A| = 0 giving a quadratic/equation in x","E","m4-g1-i5"],
+   ["|kA| = kⁿ|A| for n × n matrix; |AB| = |A||B|; |Aᵀ| = |A|; |A⁻¹| = 1/|A|","S","m4-g1-i6"]
+  ]},
+  {name:"Area of a triangle", items:[
+   ["Area = ½|x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)| by determinant","E","m4-g2-i1"],
+   ["Collinearity of three points ⇔ determinant = 0 (area zero)","E","m4-g2-i2"],
+   ["Finding k / missing coordinate from given area or collinearity","E","m4-g2-i3"],
+   ["Equation of line through two points using determinant form","S","m4-g2-i4"]
+  ]},
+  {name:"Minors, cofactors, adjoint, inverse", items:[
+   ["Minor Mᵢⱼ: determinant after deleting row i and column j","E","m4-g3-i1"],
+   ["Cofactor Aᵢⱼ = (−1)^(i+j) Mᵢⱼ — sign pattern for 3×3","E","m4-g3-i2"],
+   ["Adjoint adj A = transpose of cofactor matrix — full 3×3 computation","E","m4-g3-i3"],
+   ["A(adj A) = (adj A)A = |A| I — statement and verification","E","m4-g3-i4"],
+   ["Inverse by adjoint: A⁻¹ = adj A / |A|, only when |A| ≠ 0","E","m4-g3-i5"],
+   ["Verifying A·A⁻¹ = I after computing the inverse (accuracy check habit)","E","m4-g3-i6"],
+   ["|adj A| = |A|ⁿ⁻¹ and adj(adj A) results for 3×3 (MCQ favourites)","S","m4-g3-i7"]
+  ]},
+  {name:"System of linear equations", items:[
+   ["Writing equations as AX = B; X = A⁻¹B solution method, step by step","E","m4-g4-i1"],
+   ["Consistent with unique solution ⇔ |A| ≠ 0","E","m4-g4-i2"],
+   ["Inconsistent (no solution) vs consistent with infinitely many solutions — (adj A)B test when |A| = 0","E","m4-g4-i3"],
+   ["Solving 2- and 3-variable systems by matrix method (word problems included)","E","m4-g4-i4"],
+   ["Finding parameter k for which the system has no / infinite / unique solution","S","m4-g4-i5"]
+  ]}
+ ]},
+{title:"Continuity and Differentiability", time:"14–16 hrs", hours:15, marks:7, hue:265,
+ focus:"Calculus starts here: continuity checks, chain rule, implicit/parametric/log differentiation and second derivatives.",
+ groups:[
+  {name:"Continuity", items:[
+   ["Continuity at a point: lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a) — three-part check","E","m5-g1-i1"],
+   ["Continuity on an interval; polynomial, sin, cos, exponential functions are continuous everywhere","E","m5-g1-i2"],
+   ["Checking continuity of piecewise functions at the joining point(s)","E","m5-g1-i3"],
+   ["Finding k / a, b so a piecewise function is continuous at the given point","E","m5-g1-i4"],
+   ["Continuity of rational functions; points of discontinuity where denominator = 0","E","m5-g1-i5"],
+   ["Algebra of continuous functions: sum, difference, product, quotient (denominator ≠ 0)","E","m5-g1-i6"],
+   ["Continuity of |x|, greatest-integer [x], signum-type functions — graph reasoning","S","m5-g1-i7"],
+   ["Removable vs non-removable discontinuity from the graph/limits","S","m5-g1-i8"]
+  ]},
+  {name:"Differentiability", items:[
+   ["Differentiability at a point: LHD = RHD; derivative as slope of tangent","E","m5-g2-i1"],
+   ["Every differentiable function is continuous; converse false — |x| at x = 0 counterexample","E","m5-g2-i2"],
+   ["Checking differentiability of piecewise / modulus functions at the corner point","E","m5-g2-i3"],
+   ["First-principles derivative idea: f′(x) = lim(h→0) [f(x+h) − f(x)]/h","S","m5-g2-i4"]
+  ]},
+  {name:"Standard derivatives & rules", items:[
+   ["Derivatives of xⁿ, sin x, cos x, tan x, sec x, cosec x, cot x, eˣ, log x, aˣ","E","m5-g3-i1"],
+   ["Sum, difference, product (uv)′ = u′v + uv′ and quotient rules","E","m5-g3-i2"],
+   ["Chain rule: d/dx f(g(x)) = f′(g(x))·g′(x) — nested functions","E","m5-g3-i3"],
+   ["Derivatives of sin⁻¹x, cos⁻¹x, tan⁻¹x, cot⁻¹x, sec⁻¹x, cosec⁻¹x with domains","E","m5-g3-i4"],
+   ["Derivative of eˣ and log x from first principles / standard result; d/dx aˣ = aˣ log a","E","m5-g3-i5"],
+   ["Simplifying with trig identities before differentiating (e.g. sin²x + cos²x forms)","S","m5-g3-i6"]
+  ]},
+  {name:"Implicit, parametric, logarithmic differentiation", items:[
+   ["Implicit differentiation: differentiate both sides w.r.t. x, collect dy/dx terms","E","m5-g4-i1"],
+   ["Implicit examples: x² + y² = r², xy + y² = tan x + y type equations","E","m5-g4-i2"],
+   ["Parametric form: dy/dx = (dy/dt)/(dx/dt) for x = f(t), y = g(t)","E","m5-g4-i3"],
+   ["Parametric classics: x = a cos θ, y = b sin θ; x = at², y = 2at (parabola)","E","m5-g4-i4"],
+   ["Logarithmic differentiation for y = [f(x)]^g(x): take log both sides, then differentiate","E","m5-g4-i5"],
+   ["Log differentiation examples: (sin x)^x, x^(sin x), (log x)^x, x^x + a^x type sums","E","m5-g4-i6"],
+   ["Derivative of infinite-series / repeated-power forms by log method","S","m5-g4-i7"]
+  ]},
+  {name:"Second order derivatives", items:[
+   ["Second derivative d²y/dx² — meaning and notation f′′(x)","E","m5-g5-i1"],
+   ["Computing second derivatives of explicit functions","E","m5-g5-i2"],
+   ["Second derivative in parametric form: d²y/dx² = d/dt(dy/dx) ÷ dx/dt","E","m5-g5-i3"],
+   ["Proving relations: if y = e^(m sin⁻¹x) then (1−x²)y₂ − xy₁ − m²y = 0 type","E","m5-g5-i4"],
+   ["Proving relations for y = A cos(mx) + B sin(mx), y = (sin⁻¹x)², y = e^(a cos⁻¹x)","S","m5-g5-i5"],
+   ["Mixed drill: continuity + differentiability + derivative in one case-based set","S","m5-g5-i6"]
+  ]}
+ ]},
+{title:"Application of Derivatives", time:"10–12 hrs", hours:11, marks:6, hue:290,
+ focus:"Rate of change, increasing/decreasing and maxima-minima — the most applied, word-problem-heavy calculus chapter.",
+ groups:[
+  {name:"Rate of change", items:[
+   ["Rate of change dy/dx meaning; average vs instantaneous rate","E","m6-g1-i1"],
+   ["Related rates: dA/dt, dV/dt via chain rule (circle area, sphere volume, cube)","E","m6-g1-i2"],
+   ["Ladder / shadow / water-tank filling problems — relation first, then differentiate w.r.t. t","E","m6-g1-i3"],
+   ["Marginal cost / marginal revenue: MC = dC/dx, MR = dR/dx word problems","S","m6-g1-i4"],
+   ["Sign of rate: increasing quantity positive, decreasing negative; units in the answer","S","m6-g1-i5"]
+  ]},
+  {name:"Increasing & decreasing functions", items:[
+   ["f increasing on interval if f′(x) > 0; decreasing if f′(x) < 0 — statement","E","m6-g2-i1"],
+   ["Finding intervals where a polynomial/trig function is strictly increasing/decreasing","E","m6-g2-i2"],
+   ["Critical points f′(x) = 0; sign chart of f′ across intervals","E","m6-g2-i3"],
+   ["Proving a function is always increasing/decreasing on R (f′ sign never changes)","E","m6-g2-i4"],
+   ["Increasing/decreasing on a closed interval [a, b] with endpoints handled","S","m6-g2-i5"]
+  ]},
+  {name:"Maxima and minima", items:[
+   ["Local maximum/minimum, absolute (global) maximum/minimum — definitions from graph","E","m6-g3-i1"],
+   ["First derivative test: sign change + to − = local max; − to + = local min","E","m6-g3-i2"],
+   ["Second derivative test: f′(c) = 0 and f′′(c) < 0 ⇒ max; f′′(c) > 0 ⇒ min","E","m6-g3-i3"],
+   ["When f′′(c) = 0 the test fails — fall back to first derivative test","E","m6-g3-i4"],
+   ["Absolute maxima/minima on [a, b]: check critical points AND endpoints","E","m6-g3-i5"],
+   ["Turning-point questions: maximum value of sin x + cos x, x + 1/x type functions","E","m6-g3-i6"]
+  ]},
+  {name:"Optimisation word problems", items:[
+   ["Setting up: variable, constraint equation, quantity to optimise as function of one variable","E","m6-g4-i1"],
+   ["Geometry optimisation: max area rectangle in circle / given perimeter; min surface area cylinder","E","m6-g4-i2"],
+   ["Open box from a sheet: cut squares of side x, maximise volume","E","m6-g4-i3"],
+   ["Cone/cylinder inscribed in sphere/cone — similar-triangles constraint","S","m6-g4-i4"],
+   ["Nearest point on a curve to a given point (distance squared minimisation)","S","m6-g4-i5"],
+   ["Cost/profit optimisation with two variables and one constraint","S","m6-g4-i6"],
+   ["Answer format: value of x, maximum/minimum value, units, and verification by second derivative","S","m6-g4-i7"]
+  ]}
+ ]},
+{title:"Integrals", time:"18–22 hrs", hours:20, marks:10, hue:315,
+ focus:"The biggest single chapter by marks. Standard forms, substitution, parts, partial fractions and definite-integral properties.",
+ groups:[
+  {name:"Indefinite integral basics", items:[
+   ["Integration as inverse of differentiation; ∫f(x)dx = F(x) + C, constant of integration","E","m7-g1-i1"],
+   ["Standard integrals: xⁿ (n ≠ −1), 1/x, eˣ, aˣ, sin x, cos x, sec²x, cosec²x, sec x tan x","E","m7-g1-i2"],
+   ["∫1/(1+x²) dx = tan⁻¹x, ∫1/√(1−x²) dx = sin⁻¹x, ∫1/(|x|√(x²−1)) dx = sec⁻¹x","E","m7-g1-i3"],
+   ["Algebra rules: ∫[f ± g]dx, ∫k·f(x)dx; integrating polynomials term by term","E","m7-g1-i4"],
+   ["Trig integrals after identity simplification: sin²x, cos²x, tan²x = sec²x − 1, 1/(1+sin x)","E","m7-g1-i5"],
+   ["Checking an integral by differentiating the answer","S","m7-g1-i6"]
+  ]},
+  {name:"Substitution", items:[
+   ["Substitution method: t = g(x), dt = g′(x)dx — recognising f(g(x))·g′(x) pattern","E","m7-g2-i1"],
+   ["∫f(ax+b)dx scaling: divide by a (e.g. ∫sin(3x+2)dx, ∫e^(5x)dx)","E","m7-g2-i2"],
+   ["∫f′(x)/f(x) dx = log|f(x)| + C — log-derivative pattern (tan x, cot x, sec x forms)","E","m7-g2-i3"],
+   ["Trig substitutions: x = a sin θ / a tan θ / a sec θ for √(a²−x²), √(a²+x²), √(x²−a²)","E","m7-g2-i4"],
+   ["Substitution in ∫dx/(x²+a²), ∫dx/√(a²−x²) standard reductions","E","m7-g2-i5"]
+  ]},
+  {name:"Standard special forms", items:[
+   ["∫dx/(x²+a²) = (1/a) tan⁻¹(x/a) + C","E","m7-g3-i1"],
+   ["∫dx/(x²−a²) and ∫dx/(a²−x²) log forms","E","m7-g3-i2"],
+   ["∫dx/√(x²+a²) = log|x + √(x²+a²)|; ∫dx/√(x²−a²) log form","E","m7-g3-i3"],
+   ["∫dx/√(a²−x²) = sin⁻¹(x/a) + C","E","m7-g3-i4"],
+   ["∫√(a²−x²) dx, ∫√(x²+a²) dx, ∫√(x²−a²) dx — full standard results","E","m7-g3-i5"],
+   ["Completing the square: ∫dx/(ax²+bx+c), ∫dx/√(ax²+bx+c), ∫√(ax²+bx+c) dx","E","m7-g3-i6"],
+   ["Linear numerator split: ∫(px+q)/(ax²+bx+c) dx and ∫(px+q)/√(ax²+bx+c) dx","E","m7-g3-i7"]
+  ]},
+  {name:"Partial fractions", items:[
+   ["Partial fractions: proper vs improper rational function — divide first if improper","E","m7-g4-i1"],
+   ["Distinct linear factors: A/(x−a) + B/(x−b) form and solving for A, B","E","m7-g4-i2"],
+   ["Repeated linear factor: A/(x−a) + B/(x−a)² form","E","m7-g4-i3"],
+   ["Irreducible quadratic factor: (Ax+B)/(x²+px+q) form","E","m7-g4-i4"],
+   ["Integrating after decomposition — log and tan⁻¹ terms appear","E","m7-g4-i5"],
+   ["Substitution then partial fractions: ∫dx/(eˣ−1), ∫dx/(sin x) type reductions","S","m7-g4-i6"]
+  ]},
+  {name:"Integration by parts", items:[
+   ["By parts: ∫u·v dx = u∫v dx − ∫(u′∫v dx)dx; ILATE rule for choosing u","E","m7-g5-i1"],
+   ["∫x sin x, ∫x eˣ, ∫x log x, ∫log x, ∫tan⁻¹x, ∫sin⁻¹x type integrals","E","m7-g5-i2"],
+   ["∫eˣ[f(x) + f′(x)]dx = eˣf(x) + C — spotting the pattern","E","m7-g5-i3"],
+   ["Repeated by-parts: ∫x²eˣ, ∫x² sin x; cyclic cases ∫eˣ sin x, ∫eˣ cos x","S","m7-g5-i4"],
+   ["∫√(a²−x²) derivation by parts idea (result memorised, method understood)","S","m7-g5-i5"]
+  ]},
+  {name:"Definite integrals", items:[
+   ["Definite integral ∫ₐᵇ f(x)dx = F(b) − F(a); Fundamental Theorem of Calculus (statement)","E","m7-g6-i1"],
+   ["Evaluating definite integrals by substitution — change limits when variable changes","E","m7-g6-i2"],
+   ["Properties: ∫ₐᵇ f = −∫ᵦᵃ f; ∫ₐᵃ f = 0; ∫ₐᵇ f(x)dx = ∫ₐᵇ f(a+b−x)dx (King property)","E","m7-g6-i3"],
+   ["∫₀ᵃ f(x)dx = ∫₀ᵃ f(a−x)dx applications (log/sin–cos symmetric integrals)","E","m7-g6-i4"],
+   ["Even/odd function property: ∫₋ₐᵃ f = 2∫₀ᵃ f if even, 0 if odd","E","m7-g6-i5"],
+   ["∫₀²ᵃ f(x)dx = 2∫₀ᵃ f(x)dx if f(2a−x)=f(x); = 0 if f(2a−x)=−f(x)","E","m7-g6-i6"],
+   ["Split-interval property ∫ₐᵇ = ∫ₐᶜ + ∫ᶜᵇ; modulus integrals |x−a|, |sin x| by splitting","E","m7-g6-i7"],
+   ["Definite integrals with trig/log symmetry: ∫₀^(π/2) log(sin x)dx type standard values","S","m7-g6-i8"],
+   ["Greatest-integer / fractional-part definite integrals by interval splitting","S","m7-g6-i9"],
+   ["Case-based definite integral sets: property choice + evaluation in one question","S","m7-g6-i10"]
+  ]}
+ ]},
+{title:"Application of Integrals", time:"6–8 hrs", hours:7, marks:5, hue:335,
+ focus:"Area under curves — draw the region first, limits second, integral third. The sketch earns the method marks.",
+ groups:[
+  {name:"Area under a curve", items:[
+   ["Area under y = f(x) from x = a to b: A = ∫ₐᵇ y dx (area above x-axis positive)","E","m8-g1-i1"],
+   ["Area below the x-axis: integral is negative, area = |∫ₐᵇ y dx|; split at zeros of f","E","m8-g1-i2"],
+   ["Area w.r.t. y-axis: A = ∫ y-limits x dy for x = g(y) curves","E","m8-g1-i3"],
+   ["Sketching the curve and shading the region before writing limits","E","m8-g1-i4"],
+   ["Area bounded by a curve, x-axis and ordinates x = a, x = b","E","m8-g1-i5"]
+  ]},
+  {name:"Standard curves", items:[
+   ["Area under a line / between line and axes (triangle check by geometry)","E","m8-g2-i1"],
+   ["Area of circle x² + y² = a² by integration (quadrant × 4, substitution x = a sin θ)","E","m8-g2-i2"],
+   ["Area of ellipse x²/a² + y²/b² = 1 by integration = πab","E","m8-g2-i3"],
+   ["Area under parabola y² = 4ax between ordinates; x² = 4ay version w.r.t. y","E","m8-g2-i4"],
+   ["Area enclosed by parabola and latus rectum / line y = mx type regions","E","m8-g2-i5"]
+  ]},
+  {name:"Area between curves (simple cases)", items:[
+   ["Area between curve and line: ∫(y_top − y_bottom)dx with intersection x-values as limits","E","m8-g3-i1"],
+   ["Finding intersection points of line with parabola/circle to fix limits","E","m8-g3-i2"],
+   ["Area common to circle and parabola / two parabolas — symmetry use (NCERT-type)","S","m8-g3-i3"],
+   ["Choosing dx vs dy integration whichever gives simpler limits (sideways parabola)","S","m8-g3-i4"],
+   ["Modulus regions: area bounded by |x| + |y| = a type, by symmetry","S","m8-g3-i5"],
+   ["Board drill: NCERT area exercises with figure drawn for every question","S","m8-g3-i6"]
+  ]}
+ ]},
+{title:"Differential Equations", time:"12–14 hrs", hours:13, marks:7, hue:355,
+ focus:"Order/degree, separation, homogeneous and linear — four methods, each with a fixed template. Very scoring if templates are automatic.",
+ groups:[
+  {name:"Basics: order, degree, solutions", items:[
+   ["Differential equation — definition; ordinary DE in y as function of x","E","m9-g1-i1"],
+   ["Order: highest derivative present; degree: power of highest derivative (when polynomial in derivatives)","E","m9-g1-i2"],
+   ["Degree undefined cases: sin(y′), e^(y′), log(y′′) — degree not defined","E","m9-g1-i3"],
+   ["General solution (contains arbitrary constants = order) vs particular solution (given conditions)","E","m9-g1-i4"],
+   ["Verifying that a given function is a solution by differentiating and substituting","E","m9-g1-i5"],
+   ["Forming a DE from a family of curves by eliminating arbitrary constants","S","m9-g1-i6"]
+  ]},
+  {name:"Separation of variables", items:[
+   ["Separable form dy/dx = f(x)·g(y): separate, integrate both sides, add constant","E","m9-g2-i1"],
+   ["dy/dx = (1+y²)/(1+x²), eˣ tan y dx + sec²y dy = 0 type separations","E","m9-g2-i2"],
+   ["Initial-value problems: find particular solution using y(x₀) = y₀","E","m9-g2-i3"],
+   ["Growth/decay and population/temperature word problems by separation","S","m9-g2-i4"]
+  ]},
+  {name:"Homogeneous equations", items:[
+   ["Homogeneous function: f(λx, λy) = λⁿf(x, y); degree check","E","m9-g3-i1"],
+   ["Homogeneous DE dy/dx = F(x, y) with F homogeneous of degree 0","E","m9-g3-i2"],
+   ["Substitution y = vx, dy/dx = v + x dv/dx — full working template","E","m9-g3-i3"],
+   ["Alternative substitution x = vy when dx/dy form is simpler","E","m9-g3-i4"],
+   ["Homogeneous examples: (x²+y²)dx = 2xy dy, dy/dx = (x+y)/(x−y) type","E","m9-g3-i5"],
+   ["Particular solution of a homogeneous DE with initial condition","S","m9-g3-i6"]
+  ]},
+  {name:"Linear differential equations", items:[
+   ["Linear form dy/dx + Py = Q (P, Q functions of x) — recognising it","E","m9-g4-i1"],
+   ["Integrating factor IF = e^(∫P dx) — derivation idea and computation","E","m9-g4-i2"],
+   ["Solution template: y·(IF) = ∫Q·(IF) dx + C","E","m9-g4-i3"],
+   ["Linear in x form: dx/dy + P₁x = Q₁, IF = e^(∫P₁ dy)","E","m9-g4-i4"],
+   ["Standard examples: dy/dx + y tan x = sec x; dy/dx + 2y/x = x² type","E","m9-g4-i5"],
+   ["Reducing to linear form by dividing / substituting (e.g. dy/dx + y/x = y² type is beyond — recognise limits)","S","m9-g4-i6"],
+   ["Particular solution of linear DE; word problems (amount/concentration) by linear DE","S","m9-g4-i7"],
+   ["Method-choice drill: given a DE, name separation / homogeneous / linear in 10 seconds","S","m9-g4-i8"]
+  ]}
+ ]},
+{title:"Vector Algebra", time:"10–12 hrs", hours:11, marks:6, hue:25,
+ focus:"Dot and cross products with geometric meaning. Half of Unit IV — and the language 3D Geometry is written in.",
+ groups:[
+  {name:"Vector basics", items:[
+   ["Vector vs scalar; magnitude |a⃗| and direction; representation a⃗ = a₁î + a₂ĵ + a₃k̂","E","m10-g1-i1"],
+   ["Types: zero vector, unit vector â = a⃗/|a⃗|, equal, negative, parallel/collinear vectors","E","m10-g1-i2"],
+   ["Position vector of a point P: OP⃗ = xî + yĵ + zk̂; vector AB⃗ = position of B − position of A","E","m10-g1-i3"],
+   ["Direction cosines l, m, n of a vector; l² + m² + n² = 1","E","m10-g1-i4"],
+   ["Direction ratios a, b, c and converting ratios to cosines: l = a/√(a²+b²+c²) etc.","E","m10-g1-i5"],
+   ["Components of a vector along î, ĵ, k̂; magnitude √(a₁²+a₂²+a₃²)","E","m10-g1-i6"]
+  ]},
+  {name:"Addition & scalar multiplication", items:[
+   ["Triangle and parallelogram laws of vector addition; a⃗ + b⃗ component-wise","E","m10-g2-i1"],
+   ["Scalar multiplication λa⃗: magnitude |λ||a⃗|, direction same/opposite by sign of λ","E","m10-g2-i2"],
+   ["Section formula: position vector of point dividing AB in ratio m:n (internal and external)","E","m10-g2-i3"],
+   ["Midpoint formula and centroid of triangle position vector (a⃗+b⃗+c⃗)/3","E","m10-g2-i4"],
+   ["Collinearity of points A, B, C via AB⃗ = λAC⃗ / section-formula method","S","m10-g2-i5"]
+  ]},
+  {name:"Scalar (dot) product", items:[
+   ["a⃗·b⃗ = |a⃗||b⃗|cos θ; component form a₁b₁ + a₂b₂ + a₃b₃","E","m10-g3-i1"],
+   ["Angle between vectors: cos θ = a⃗·b⃗/(|a⃗||b⃗|); acute/obtuse from sign of dot product","E","m10-g3-i2"],
+   ["Perpendicular vectors ⇔ a⃗·b⃗ = 0 — finding λ for perpendicularity","E","m10-g3-i3"],
+   ["Projection of a⃗ on b⃗: scalar projection a⃗·b̂; vector projection ((a⃗·b⃗)/|b⃗|²)b⃗","E","m10-g3-i4"],
+   ["Properties: commutative, distributive; î·î = ĵ·ĵ = k̂·k̂ = 1, î·ĵ = 0 etc.","E","m10-g3-i5"],
+   ["|a⃗ + b⃗|² and |a⃗ − b⃗|² expansions; unit vectors with given angle conditions","S","m10-g3-i6"]
+  ]},
+  {name:"Vector (cross) product", items:[
+   ["a⃗ × b⃗ magnitude |a⃗||b⃗|sin θ, direction by right-hand rule; a⃗ × b⃗ = −(b⃗ × a⃗)","E","m10-g4-i1"],
+   ["Determinant form of a⃗ × b⃗ with î, ĵ, k̂ rows — computation","E","m10-g4-i2"],
+   ["Parallel vectors ⇔ a⃗ × b⃗ = 0⃗; î×ĵ = k̂, ĵ×k̂ = î, k̂×î = ĵ (cyclic)","E","m10-g4-i3"],
+   ["Area of parallelogram with adjacent sides a⃗, b⃗: |a⃗ × b⃗|","E","m10-g4-i4"],
+   ["Area of triangle with sides a⃗, b⃗: ½|a⃗ × b⃗|; area from three points via AB⃗ × AC⃗","E","m10-g4-i5"],
+   ["Unit vector perpendicular to both a⃗ and b⃗: ±(a⃗ × b⃗)/|a⃗ × b⃗|","E","m10-g4-i6"],
+   ["Finding λ so vectors are parallel/perpendicular using cross/dot conditions together","S","m10-g4-i7"],
+   ["Board drill: mixed dot/cross + projection + area in one case-based set","S","m10-g4-i8"]
+  ]}
+ ]},
+{title:"Three Dimensional Geometry", time:"12–14 hrs", hours:13, marks:8, hue:45,
+ focus:"Equations of a line, angle between lines and shortest distance — the longest-answer chapter of Unit IV.",
+ groups:[
+  {name:"Direction cosines & ratios of a line", items:[
+   ["Direction cosines l, m, n of a line; l² + m² + n² = 1","E","m11-g1-i1"],
+   ["Direction ratios a, b, c of line joining (x₁,y₁,z₁) and (x₂,y₂,z₂): differences of coordinates","E","m11-g1-i2"],
+   ["Converting direction ratios to direction cosines (sign choice for directed line)","E","m11-g1-i3"],
+   ["Direction cosines of coordinate axes and of a line equally inclined to axes","S","m11-g1-i4"]
+  ]},
+  {name:"Equation of a line", items:[
+   ["Vector equation: r⃗ = a⃗ + λb⃗ (point + direction) — writing and reading off point/direction","E","m11-g2-i1"],
+   ["Cartesian equation: (x−x₁)/a = (y−y₁)/b = (z−z₁)/c","E","m11-g2-i2"],
+   ["Converting vector ↔ cartesian form of a line","E","m11-g2-i3"],
+   ["Line through two given points — vector and cartesian forms","E","m11-g2-i4"],
+   ["Parametric point on a line: (x₁+aλ, y₁+bλ, z₁+cλ) and using it in conditions","E","m11-g2-i5"],
+   ["Line parallel/perpendicular to a given line or axis — direction choice","S","m11-g2-i6"]
+  ]},
+  {name:"Angle between lines", items:[
+   ["Angle between lines by direction ratios: cos θ = |a₁a₂+b₁b₂+c₁c₂|/(√(a₁²+b₁²+c₁²)√(a₂²+b₂²+c₂²))","E","m11-g3-i1"],
+   ["Angle between lines by direction cosines: cos θ = |l₁l₂ + m₁m₂ + n₁n₂|","E","m11-g3-i2"],
+   ["Perpendicular lines condition a₁a₂+b₁b₂+c₁c₂ = 0; parallel condition ratios proportional","E","m11-g3-i3"],
+   ["Finding λ / unknown direction component from given angle (e.g. 60° / perpendicular)","S","m11-g3-i4"]
+  ]},
+  {name:"Shortest distance & skew lines", items:[
+   ["Skew lines: neither parallel nor intersecting (non-coplanar); intersecting lines concept","E","m11-g4-i1"],
+   ["Shortest distance between skew lines: |(a₂⃗−a₁⃗)·(b₁⃗×b₂⃗)| / |b₁⃗×b₂⃗| — full template","E","m11-g4-i2"],
+   ["Shortest distance between parallel lines: |(a₂⃗−a₁⃗) × b̂| form","E","m11-g4-i3"],
+   ["Checking whether two lines intersect: shortest distance = 0 / solving parametric equations","E","m11-g4-i4"],
+   ["Foot of perpendicular from a point to a line; distance of a point from a line","S","m11-g4-i5"],
+   ["Image of a point in a line (reflection) — foot of perpendicular is midpoint","S","m11-g4-i6"],
+   ["Board drill: one full shortest-distance long answer with neat determinant working","S","m11-g4-i7"]
+  ]}
+ ]},
+{title:"Linear Programming", time:"5–7 hrs", hours:6, marks:5, hue:70,
+ focus:"Small unit, fixed 5 marks, fully graphical. Corner-point method done carefully is a guaranteed score.",
+ groups:[
+  {name:"Formulation", items:[
+   ["LPP terminology: decision variables, objective function Z, constraints, non-negativity x, y ≥ 0","E","m12-g1-i1"],
+   ["Formulating an LPP from a word problem (diet, manufacturing, transport-type setups)","E","m12-g1-i2"],
+   ["Constraints as linear inequalities; ≤, ≥ direction from wording (at most / at least)","E","m12-g1-i3"],
+   ["Objective: maximise profit / minimise cost — reading it correctly from the problem","E","m12-g1-i4"]
+  ]},
+  {name:"Graphical method", items:[
+   ["Graphing a linear inequality: boundary line + test point (origin) for the half-plane","E","m12-g2-i1"],
+   ["Feasible region: common region of all constraints including x, y ≥ 0","E","m12-g2-i2"],
+   ["Feasible vs infeasible region/solution; bounded vs unbounded feasible region","E","m12-g2-i3"],
+   ["Corner points (vertices) of feasible region — finding intersections of boundary lines","E","m12-g2-i4"],
+   ["Corner point method: evaluate Z at every corner; optimum occurs at a corner (theorem idea)","E","m12-g2-i5"],
+   ["Maximum/minimum value and the point where it occurs — full answer statement","E","m12-g2-i6"]
+  ]},
+  {name:"Special cases", items:[
+   ["Unbounded region: check whether optimum exists (open half-plane test for max/min)","E","m12-g3-i1"],
+   ["Multiple optimal solutions: objective line parallel to a boundary edge","S","m12-g3-i2"],
+   ["Infeasible LPP: empty feasible region — stating no feasible solution","S","m12-g3-i3"],
+   ["Up to three non-trivial constraints — NCERT-size problems only, neat graph with scale","E","m12-g3-i4"],
+   ["Board drill: two full LPPs (one max, one min) with graph, corner table and conclusion","S","m12-g3-i5"],
+   ["Common errors: wrong half-plane, missed non-negativity, corner missed at axis intercept","S","m12-g3-i6"]
+  ]}
+ ]},
+{title:"Probability", time:"12–14 hrs", hours:13, marks:8, hue:95,
+ focus:"Conditional probability, total probability and Bayes' theorem — tree diagrams turn every long answer into arithmetic.",
+ groups:[
+  {name:"Conditional probability", items:[
+   ["Conditional probability P(A|B) = P(A∩B)/P(B), P(B) ≠ 0 — meaning and computation","E","m13-g1-i1"],
+   ["Properties: P(S|B) = 1, P((A∪B)|C) = P(A|C) + P(B|C) − P((A∩B)|C), P(A′|B) = 1 − P(A|B)","E","m13-g1-i2"],
+   ["Conditional probability from a table / two-dice / cards without replacement setups","E","m13-g1-i3"],
+   ["P(A∩B) = P(A)·P(B|A) = P(B)·P(A|B) — multiplication rule general form","E","m13-g1-i4"]
+  ]},
+  {name:"Independent events", items:[
+   ["Independent events: P(A∩B) = P(A)·P(B); equivalently P(A|B) = P(A)","E","m13-g2-i1"],
+   ["Checking independence of given events from probabilities / sample space","E","m13-g2-i2"],
+   ["Independence of complements: A, B independent ⇒ A′, B′ independent (and mixed pairs)","E","m13-g2-i3"],
+   ["Mutually exclusive vs independent — why they cannot both hold (unless P = 0)","E","m13-g2-i4"],
+   ["At-least-one problems: 1 − P(none) with independent trials (shots, bulbs, solvers)","S","m13-g2-i5"]
+  ]},
+  {name:"Total probability & Bayes' theorem", items:[
+   ["Partition of sample space: mutually exclusive + exhaustive events E₁…Eₙ","E","m13-g3-i1"],
+   ["Theorem of total probability: P(A) = Σ P(Eᵢ)·P(A|Eᵢ)","E","m13-g3-i2"],
+   ["Bayes' theorem: P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ) — statement","E","m13-g3-i3"],
+   ["Tree diagram method for total probability and Bayes questions","E","m13-g3-i4"],
+   ["Classic Bayes setups: bags/urns, machines producing defectives, medical test, transferred ball","E","m13-g3-i5"],
+   ["Prior vs posterior probability reading of a Bayes answer","S","m13-g3-i6"],
+   ["Two-stage experiments: coin/die chooses the bag, then draw — full solution format","S","m13-g3-i7"]
+  ]},
+  {name:"Board drill", items:[
+   ["NCERT probability exercises — conditional, independence, Bayes sets","S","m13-g4-i1"],
+   ["Previous-year Bayes/total-probability long answers with tree diagram","S","m13-g4-i2"],
+   ["Assertion–reason and case-based probability sets (cards, dice, bags)","S","m13-g4-i3"],
+   ["Formula card: conditional, multiplication, independence, total probability, Bayes on one page","S","m13-g4-i4"]
+  ]}
+ ]}
+];
+
+/* ---------- state ---------- */
+var checked = {};           // id -> true (auto-saved to localStorage; export/import to move devices)
+var STORAGE_KEY = "class-12-cbse-mathematics-syllabus-checklist:checkedIds:v1";
+
+function saveProgress(){
+  try{
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Object.keys(checked).sort()));
+  }catch(e){ /* storage unavailable (e.g. private mode) — ticks still work for this session */ }
+}
+function clearSavedProgress(){
+  try{ window.localStorage.removeItem(STORAGE_KEY); }catch(e){}
+}
+function restoreProgress(){
+  var ids;
+  try{ ids = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch(e){ return; }
+  if(!Array.isArray(ids)) return;
+  checked = {};
+  ids.forEach(function(id){ if(itemEls[id]) checked[id] = true; });
+  Object.keys(itemEls).forEach(function(id){
+    var on = !!checked[id];
+    itemEls[id].input.checked = on;
+    itemEls[id].li.classList.toggle("done", on);
+  });
+}
+var filter = "all";
+var query = "";
+var totalItems = 0, totalEssential = 0;
+var chapterEls = [], itemEls = {};   // id -> {li, input, chapterIndex, type}
+var $ = function(id){ return document.getElementById(id); };
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function build(){
+  var main = $("chapters"), dock = $("dock");
+  CHAPTERS.forEach(function(ch, ci){
+    var chTotal = 0, chEss = 0;
+    ch.groups.forEach(function(g){ g.items.forEach(function(it){ chTotal++; if(it[1]==="E") chEss++; }); });
+    totalItems += chTotal; totalEssential += chEss;
+
+    var sec = document.createElement("section");
+    sec.className = "chapter";
+    sec.id = "chapter-" + (ci+1);
+    sec.style.setProperty("--hue", ch.hue);
+    sec.setAttribute("aria-label", "Chapter " + (ci+1) + ": " + ch.title);
+
+    var groupsHtml = "";
+    ch.groups.forEach(function(g, gi){
+      groupsHtml += '<div class="group" data-group="' + gi + '"><h3>' + esc(g.name) +
+        ' <span class="g-count" data-gcount></span></h3><ul class="items">';
+      g.items.forEach(function(it){
+        var id = it[2];   // baked-in stable ID — not derived from position, so reordering can't move saved ticks
+        groupsHtml += '<li class="item" data-id="' + id + '" data-type="' + it[1] + '">' +
+          '<label><input type="checkbox" id="' + id + '" aria-label="' + esc(it[0]) + '">' +
+          '<span class="txt">' + esc(it[0]) + '</span>' +
+          '<span class="tag ' + it[1].toLowerCase() + '">' + (it[1]==="E" ? "ESSENTIAL" : "SUPPLEMENTARY") + '</span>' +
+          '</label></li>';
+      });
+      groupsHtml += "</ul></div>";
+    });
+
+    sec.innerHTML =
+      '<div class="ch-head"><div class="ch-head-main">' +
+        '<div class="ch-num">' + String(ci+1).padStart(2,"0") + '</div>' +
+        '<div class="ch-titlebox"><h2>' + esc(ch.title) + '</h2><p class="ch-focus">' + esc(ch.focus) + '</p>' +
+        '<div class="ch-meta">' +
+          '<span class="pill">Suggested time <b>' + ch.time + '</b></span>' +
+          '<span class="pill">Board weightage <b>≈ ' + ch.marks + ' marks</b></span>' +
+          '<span class="pill"><b>' + chEss + '</b> essential · <b>' + (chTotal-chEss) + '</b> supplementary</span>' +
+          '<span class="pill count" data-chcount>0 / ' + chTotal + ' done · 0%</span>' +
+        '</div></div>' +
+        '<div class="ch-actions">' +
+          '<button type="button" class="mini-btn" data-act="toggle" aria-expanded="true">Collapse</button>' +
+          '<button type="button" class="mini-btn" data-act="all">Tick all</button>' +
+          '<button type="button" class="mini-btn" data-act="clear">Clear</button>' +
+        '</div>' +
+      '</div><div class="ch-bar"><div class="ch-bar-fill" data-chbar></div></div></div>' +
+      '<div class="ch-body">' + groupsHtml + '</div>';
+    main.appendChild(sec);
+    chapterEls.push({sec:sec, total:chTotal, essential:chEss, hours:ch.hours, title:ch.title});
+
+    var db = document.createElement("button");
+    db.type = "button";
+    db.innerHTML = (ci+1) + '<span class="dot"></span>';
+    db.title = "Chapter " + (ci+1) + ": " + ch.title;
+    db.setAttribute("aria-label", "Go to chapter " + (ci+1) + ": " + ch.title);
+    db.addEventListener("click", function(){
+      sec.classList.remove("collapsed");
+      syncToggleBtn(sec);
+      sec.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block:"start"});
+    });
+    dock.appendChild(db);
+    chapterEls[ci].dockBtn = db;
+
+    sec.querySelectorAll(".item").forEach(function(li){
+      var input = li.querySelector("input");
+      itemEls[li.dataset.id] = {li:li, input:input, chapter:ci, type:li.dataset.type,
+        text: li.querySelector(".txt").textContent.toLowerCase()};
+      input.addEventListener("change", function(){
+        if(input.checked) checked[li.dataset.id] = true; else delete checked[li.dataset.id];
+        li.classList.toggle("done", input.checked);
+        saveProgress();
+        update(); applyFilter();
+      });
+    });
+
+    sec.querySelector('[data-act="toggle"]').addEventListener("click", function(){
+      sec.classList.toggle("collapsed"); syncToggleBtn(sec);
+    });
+    sec.querySelector('[data-act="all"]').addEventListener("click", function(){ setChapter(ci, true); });
+    sec.querySelector('[data-act="clear"]').addEventListener("click", function(){ setChapter(ci, false); });
+
+    sec.addEventListener("pointermove", function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+      sec.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+    });
+  });
+}
+
+function syncToggleBtn(sec){
+  var btn = sec.querySelector('[data-act="toggle"]');
+  var collapsed = sec.classList.contains("collapsed");
+  btn.textContent = collapsed ? "Expand" : "Collapse";
+  btn.setAttribute("aria-expanded", String(!collapsed));
+}
+
+function setChapter(ci, value){
+  Object.keys(itemEls).forEach(function(id){
+    var rec = itemEls[id];
+    if(rec.chapter !== ci) return;
+    rec.input.checked = value;
+    rec.li.classList.toggle("done", value);
+    if(value) checked[id] = true; else delete checked[id];
+  });
+  saveProgress();
+  update(); applyFilter();
+  toast(value ? "Chapter " + (ci+1) + " fully ticked." : "Chapter " + (ci+1) + " cleared.");
+}
+
+function counts(){
+  var done = 0, essDone = 0, chaptersDone = 0, hoursLeft = 0;
+  var perChapter = chapterEls.map(function(){ return 0; });
+  Object.keys(checked).forEach(function(id){
+    var rec = itemEls[id]; if(!rec) return;
+    done++; perChapter[rec.chapter]++;
+    if(rec.type === "E") essDone++;
+  });
+  chapterEls.forEach(function(ch, ci){
+    if(perChapter[ci] === ch.total) chaptersDone++;
+    hoursLeft += ch.hours * (1 - perChapter[ci]/ch.total);
+  });
+  return {done:done, essDone:essDone, chaptersDone:chaptersDone, hoursLeft:hoursLeft, perChapter:perChapter};
+}
+
+var RING_C = 2 * Math.PI * 62;
+function update(){
+  var c = counts();
+  var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+  $("overallPct").textContent = pct + "%";
+  $("statDone").textContent = c.done + " / " + totalItems;
+  $("statEssential").textContent = c.essDone + " / " + totalEssential;
+  $("statChapters").textContent = c.chaptersDone + " / " + CHAPTERS.length;
+  $("statTime").textContent = c.hoursLeft < 0.5 ? "0 hrs" : "≈ " + Math.round(c.hoursLeft) + " hrs";
+  $("barFill").style.width = pct + "%";
+  $("barTrack").setAttribute("aria-valuenow", pct);
+  var ring = $("ringFg");
+  ring.style.strokeDasharray = RING_C;
+  ring.style.strokeDashoffset = RING_C * (1 - (totalItems ? c.done/totalItems : 0));
+
+  var msg;
+  if(c.done === 0) msg = "<strong>Start with Chapter 1.</strong> One honest tick at a time.";
+  else if(pct < 25) msg = "<strong>Momentum building.</strong> Keep the essential topics first in every chapter.";
+  else if(pct < 50) msg = "<strong>Quarter-plus done.</strong> Mix in previous-year questions as you finish each chapter.";
+  else if(pct < 75) msg = "<strong>Past halfway.</strong> Start timed revision of the early chapters alongside new ones.";
+  else if(pct < 100) msg = "<strong>Final stretch.</strong> Supplementary topics and full-paper mocks now.";
+  else msg = "<strong>Syllabus complete.</strong> Now it is only revision, PYQs and mock papers. Go get those marks.";
+  $("barMsg").innerHTML = msg;
+
+  chapterEls.forEach(function(ch, ci){
+    var d = c.perChapter[ci], p = Math.round(d/ch.total*100);
+    ch.sec.querySelector("[data-chcount]").textContent = d + " / " + ch.total + " done · " + p + "%";
+    ch.sec.querySelector("[data-chbar]").style.width = p + "%";
+    ch.sec.classList.toggle("done", d === ch.total);
+    ch.dockBtn.classList.toggle("complete", d === ch.total);
+    ch.dockBtn.classList.toggle("partial", d > 0 && d < ch.total);
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var items = g.querySelectorAll(".item"), gd = 0;
+      items.forEach(function(li){ if(checked[li.dataset.id]) gd++; });
+      g.querySelector("[data-gcount]").textContent = gd + "/" + items.length;
+    });
+  });
+}
+
+function applyFilter(){
+  var anyVisible = false;
+  chapterEls.forEach(function(ch){
+    var chVisible = false;
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var gVisible = false;
+      g.querySelectorAll(".item").forEach(function(li){
+        var rec = itemEls[li.dataset.id];
+        var isDone = !!checked[li.dataset.id];
+        var show = true;
+        if(filter === "E" || filter === "S") show = rec.type === filter;
+        else if(filter === "remaining") show = !isDone;
+        else if(filter === "done") show = isDone;
+        if(show && query) show = rec.text.indexOf(query) !== -1;
+        li.style.display = show ? "" : "none";
+        if(show) gVisible = true;
+      });
+      g.style.display = gVisible ? "" : "none";
+      if(gVisible) chVisible = true;
+    });
+    ch.sec.style.display = chVisible ? "" : "none";
+    if(chVisible) anyVisible = true;
+  });
+  $("emptyState").classList.toggle("show", !anyVisible);
+}
+
+/* ---------- toast ---------- */
+var toastTimer = null;
+function toast(text){
+  var t = $("toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+}
+
+function reducedMotion(){
+  return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/* ---------- controls ---------- */
+function wireControls(){
+  $("filterSeg").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-filter]"); if(!btn) return;
+    filter = btn.dataset.filter;
+    this.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    applyFilter();
+  });
+  $("searchInput").addEventListener("input", function(){
+    query = this.value.trim().toLowerCase(); applyFilter();
+  });
+  $("expandBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.remove("collapsed"); syncToggleBtn(ch.sec); });
+  });
+  $("collapseBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.add("collapsed"); syncToggleBtn(ch.sec); });
+    window.scrollTo({top:0, behavior: reducedMotion() ? "auto" : "smooth"});
+  });
+
+  var modal = $("resetModal");
+  $("resetBtn").addEventListener("click", function(){
+    var c = counts();
+    $("resetText").textContent = c.done === 0
+      ? "There are no ticks to clear yet — your checklist is already at zero."
+      : "All " + c.done + " ticked subtopics across the 13 chapters will be cleared, including the progress saved in this browser. Export your progress first if you want a backup.";
+    modal.classList.add("show");
+    $("resetCancel").focus();
+  });
+  $("resetCancel").addEventListener("click", function(){ modal.classList.remove("show"); });
+  modal.addEventListener("click", function(e){ if(e.target === modal) modal.classList.remove("show"); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modal.classList.remove("show");
+  });
+  $("resetConfirm").addEventListener("click", function(){
+    checked = {};
+    clearSavedProgress();
+    Object.keys(itemEls).forEach(function(id){
+      itemEls[id].input.checked = false;
+      itemEls[id].li.classList.remove("done");
+    });
+    modal.classList.remove("show");
+    update(); applyFilter();
+    toast("Progress reset. Fresh start — Chapter 1 awaits.");
+  });
+
+  $("exportBtn").addEventListener("click", function(){
+    var c = counts();
+    var payload = {
+      app: "Class 12 CBSE Mathematics Syllabus Checklist",
+      exportedAt: new Date().toISOString(),
+      completed: c.done, total: totalItems,
+      percent: totalItems ? Math.round(c.done/totalItems*100) : 0,
+      checkedIds: Object.keys(checked).sort()
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "mathematics-syllabus-progress.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    toast("Progress exported — " + c.done + " of " + totalItems + " subtopics saved to file.");
+  });
+
+  $("importBtn").addEventListener("click", function(){ $("importFile").click(); });
+  $("importFile").addEventListener("change", function(){
+    var file = this.files && this.files[0];
+    this.value = "";
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      try{
+        var data = JSON.parse(reader.result);
+        var ids = Array.isArray(data) ? data : data.checkedIds;
+        if(!Array.isArray(ids)) throw new Error("bad file");
+        checked = {};
+        var applied = 0;
+        ids.forEach(function(id){ if(itemEls[id]){ checked[id] = true; applied++; } });
+        Object.keys(itemEls).forEach(function(id){
+          var on = !!checked[id];
+          itemEls[id].input.checked = on;
+          itemEls[id].li.classList.toggle("done", on);
+        });
+        saveProgress();
+        update(); applyFilter();
+        toast("Progress imported — " + applied + " subtopics ticked.");
+      }catch(err){
+        toast("That file could not be read. Import a progress file exported from this checklist.");
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var c = counts();
+    var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+    var lines = ["Class 12 CBSE Mathematics — syllabus progress: " + pct + "% (" + c.done + "/" + totalItems + " subtopics, " +
+      c.essDone + "/" + totalEssential + " essential)"];
+    chapterEls.forEach(function(ch, ci){
+      lines.push((ci+1) + ". " + ch.title + " — " + c.perChapter[ci] + "/" + ch.total +
+        " (" + Math.round(c.perChapter[ci]/ch.total*100) + "%)");
+    });
+    var text = lines.join("\n");
+    function done(){ toast("Summary copied to clipboard."); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  var dash = $("dash");
+  dash.addEventListener("pointermove", function(e){
+    var r = dash.getBoundingClientRect();
+    dash.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+    dash.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+  });
+}
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  ta.remove();
+}
+
+/* ---------- reveal + dock active state ---------- */
+function wireObservers(){
+  if(!("IntersectionObserver" in window) || reducedMotion()){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.04});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+  if("IntersectionObserver" in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          chapterEls.forEach(function(ch){
+            ch.dockBtn.classList.toggle("active", ch.sec === en.target);
+          });
+        }
+      });
+    }, {rootMargin: "-30% 0px -55% 0px"});
+    chapterEls.forEach(function(ch){ io2.observe(ch.sec); });
+  }
+}
+
+/* ---------- particle field (vgpu-style backdrop) ---------- */
+function particles(){
+  var canvas = $("particles"), ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  var W, H, pts = [], raf = null;
+  var COLORS = ["46,230,184","25,184,214","155,123,255","255,201,77"];
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    var n = Math.min(110, Math.floor(W * H / 16000));
+    pts = [];
+    for(var i=0;i<n;i++){
+      pts.push({x:Math.random()*W, y:Math.random()*H,
+        vx:(Math.random()-.5)*.32, vy:(Math.random()-.5)*.32,
+        r:Math.random()*1.7+.5, c:COLORS[i%COLORS.length], a:Math.random()*.55+.2});
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){
+      var p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if(p.x<0) p.x=W; if(p.x>W) p.x=0; if(p.y<0) p.y=H; if(p.y>H) p.y=0;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = "rgba(" + p.c + "," + p.a + ")"; ctx.fill();
+    }
+    for(var a=0;a<pts.length;a++) for(var b=a+1;b<pts.length;b++){
+      var dx=pts[a].x-pts[b].x, dy=pts[a].y-pts[b].y, d=dx*dx+dy*dy;
+      if(d<12100){
+        ctx.beginPath(); ctx.moveTo(pts[a].x,pts[a].y); ctx.lineTo(pts[b].x,pts[b].y);
+        ctx.strokeStyle = "rgba(46,230,184," + (0.10*(1-d/12100)) + ")";
+        ctx.lineWidth = 1; ctx.stroke();
+      }
+    }
+    raf = requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  if(reducedMotion()){ draw(); cancelAnimationFrame(raf); return; }
+  draw();
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ cancelAnimationFrame(raf); raf=null; }
+    else if(!raf){ draw(); }
+  });
+}
+
+build();
+restoreProgress();
+wireControls();
+update();
+applyFilter();
+wireObservers();
+particles();
+</script>
+</body>
+</html>
